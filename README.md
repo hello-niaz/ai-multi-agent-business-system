@@ -1,4 +1,4 @@
-# 🤖 Autonomous AI Multi-Agent Business System
+# 🕹 Autonomous AI Multi-Agent Business System
 
 > A fully autonomous AI-powered multi-agent system designed to manage business operations including email, calendar, contacts, meetings, and content workflows.
 
